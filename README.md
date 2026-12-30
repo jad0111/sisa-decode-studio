@@ -1,2 +1,30 @@
-# sisa-decode-studio
-AI Video Production Guidelines &amp; Tools
+# SISA DECODE STUDIO
+
+짧은 영상의 발주, 생성, 검수, 인계를 위한 한국어 가이드입니다.
+
+1. [공통 제작 가이드](SKILL.md)에서 장면의 위험을 확인하고 발주 양식을 작성하세요.
+2. [도구별 지침](AGENTS-KO.md)에서 담당 플랫폼 항목을 읽고 한 컷만 시험하세요.
+3. 검수 결과와 다음 작업을 비공개 작업 폴더에 기록하세요.
+
+## 복사해서 전달할 문구
+
+> https://github.com/jad0111/sisa-decode-studio 의 SKILL.md와 AGENTS-KO.md에서 본인 도구에 해당하는 지침을 읽어줘. 이번 발주에서 오류 위험이 높은 컷과 대체안을 먼저 정리해줘. 발주된 범위에서 한 컷만 시험하고 사용 구간과 미확인 항목을 보고해줘. 생성 중인 요청은 중복 제출하지 마.
+
+## 선택 사항 — 로컬 검수
+
+Python 3.9 이상과 FFmpeg, ffprobe가 있는 환경에서 [qc.py](qc.py)를 실행합니다. 입력은 35초 이하의 로컬 영상입니다. 출력 폴더는 새 이름을 사용하세요.
+
+```bash
+python3 qc.py clip.mp4 review_01
+```
+
+- sheet.jpg는 시간순으로 왼쪽 위부터 배열한 16장 미리보기입니다.
+- report.json은 원본 크기, 해상도, 프레임률, 음성 트랙 여부와 확인할 시간대를 담습니다.
+- 기본 표시 기준은 검은 화면 0.25초, 정지 1초, 무음 0.4초 이상입니다. 의도한 정지와 무음도 표시됩니다. 오디오 트랙이 없으면 audio가 false입니다.
+- 샘플 사이의 변형, 글자 오류, 발음과 반응 속도는 직접 확인하세요. 결과는 항상 검토 대기 상태입니다.
+
+영상 생성, 계정 연결, 자동 재시도, 업로드는 실행하지 않습니다. 개인 정보, 인증 정보, 실제 작업 파일은 공개 저장소에 올리지 마세요.
+
+## 참고 프로젝트
+
+[MoonReel](https://github.com/siri2moon/moonreel)의 장면별 작업 흐름과 [Higgsfield Skills](https://github.com/higgsfield-ai/skills)의 작업별 지침 구성을 참고했습니다. 두 프로젝트를 설치할 필요는 없습니다.
