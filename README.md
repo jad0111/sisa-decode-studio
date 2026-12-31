@@ -1,4 +1,6 @@
-# SISA DECODE STUDIO v1.3.1
+# SISA DECODE STUDIO v1.4
+
+[음성 청취 후보 검사](LISTEN.md) · [검사 코드](listen_qc.py) — 짧은 선행음, 연속 반복, 음색 급변 등을 찾아 청취용 WAV를 만듭니다. 합성 신호로 검증한 시험판입니다.
 
 [숏츠 대본 작성 가이드](SCRIPT.md) — 기본 말투와 문답형 예문, 수정 전후 비교, 음성 발주 전 자체 검수
 
